@@ -70,8 +70,12 @@
         <br /><strong>Python</strong><br /><sub>AI / ML</sub><br>
       </td>
       <td align="center" width="120">
-        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="60" height="60" />
-        <br /><strong>C++</strong><br /><sub>LANGUAGE</sub><br>
+        <br><picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/ffffff" />
+          <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ollama/ollama-original.svg" />
+          <img src="https://cdn.simpleicons.org/ollama/ffffff" width="60" height="60" alt="Ollama" />
+        </picture>
+        <br /><strong>Ollama</strong><br /><sub>AI / ML</sub><br>
       </td>
     </tr>
     <tr>
@@ -110,8 +114,8 @@
         <br /><strong>Google Cloud</strong><br /><sub>CLOUD</sub><br>
       </td>
       <td align="center" width="120">
-        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="60" height="60" />
-        <br /><strong>Tailwind CSS</strong><br /><sub>FRAMEWORK</sub><br>
+        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" width="60" height="60" />
+        <br /><strong>Hugging Face</strong><br /><sub>AI / ML</sub><br>
       </td>
       <td align="center" width="120">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="60" height="60" />
