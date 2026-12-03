@@ -30,7 +30,7 @@
 <div>
   <img src="./flame.jpg" align="right" width="200" style="margin-left: 20px;" />
   <p>
-    <a href="https://github.com/biswa16-dev/Kryon"><img src="https://img.shields.io/badge/KRYON-000000?style=for-the-badge&logo=github&logoColor=white" align="center" /></a> &nbsp; Citation-backed RAG assistant for university policies and syllabi powered by hybrid FAISS + BM25 search, cross-encoder re-ranking, refusal guardrails, and LoRA fine-tuned Flan-T5.
+    <a href="https://github.com/biswa16-dev/Kryon"><img src="https://img.shields.io/badge/KRYON-000000?style=for-the-badge&logo=github&logoColor=white" align="center" /></a> &nbsp; Citation-backed RAG assistant for university policies and syllabi.
   </p>
   <br/>
   <p>
