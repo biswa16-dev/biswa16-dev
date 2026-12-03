@@ -70,11 +70,7 @@
         <br /><strong>Python</strong><br /><sub>AI / ML</sub><br>
       </td>
       <td align="center" width="120">
-        <br><picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/ffffff" />
-          <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ollama/ollama-original.svg" />
-          <img src="https://cdn.simpleicons.org/ollama/ffffff" width="60" height="60" alt="Ollama" />
-        </picture>
+        <br><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/ollama.svg" width="60" height="60" alt="Ollama" />
         <br /><strong>Ollama</strong><br /><sub>AI / ML</sub><br>
       </td>
     </tr>
