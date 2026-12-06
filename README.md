@@ -53,89 +53,89 @@
   <br/>
   <table border="0" align="center">
     <tr>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" height="60" alt="Python" />
         <br /><strong>Python</strong><br /><sub>AI / ML</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="60" height="60" alt="PyTorch" />
         <br /><strong>PyTorch</strong><br /><sub>AI / ML</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" width="60" height="60" alt="Hugging Face" />
         <br /><strong>Hugging Face</strong><br /><sub>AI / ML</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/ollama.svg" width="60" height="60" alt="Ollama" />
         <br /><strong>Ollama</strong><br /><sub>AI / ML</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="60" height="60" alt="FastAPI" />
         <br /><strong>FastAPI</strong><br /><sub>BACKEND</sub><br>
       </td>
     </tr>
     <tr>
-      <td align="center" width="120">
-        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="60" height="60" alt="React" />
-        <br /><strong>React</strong><br /><sub>FRONTEND</sub><br>
-      </td>
-      <td align="center" width="120">
-        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="60" height="60" alt="Next.js" />
-        <br /><strong>Next.js</strong><br /><sub>FRONTEND</sub><br>
-      </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="60" height="60" alt="TypeScript" />
         <br /><strong>TypeScript</strong><br /><sub>LANGUAGE</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
+        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="60" height="60" alt="React" />
+        <br /><strong>React</strong><br /><sub>FRONTEND</sub><br>
+      </td>
+      <td align="center" width="145">
+        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="60" height="60" alt="Next.js" />
+        <br /><strong>Next.js</strong><br /><sub>FRONTEND</sub><br>
+      </td>
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="60" height="60" alt="Tailwind CSS" />
         <br /><strong>Tailwind CSS</strong><br /><sub>FRAMEWORK</sub><br>
       </td>
-      <td align="center" width="120">
-        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="60" height="60" alt="Node.js" />
-        <br /><strong>Node.js</strong><br /><sub>BACKEND</sub><br>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="60" height="60" alt="C++" />
         <br /><strong>C++</strong><br /><sub>LANGUAGE</sub><br>
       </td>
-      <td align="center" width="120">
+    </tr>
+    <tr>
+      <td align="center" width="145">
+        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="60" height="60" alt="Node.js" />
+        <br /><strong>Node.js</strong><br /><sub>BACKEND</sub><br>
+      </td>
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="60" height="60" alt="Firebase" />
         <br /><strong>Firebase</strong><br /><sub>BACKEND</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="60" height="60" alt="PostgreSQL" />
         <br /><strong>PostgreSQL</strong><br /><sub>DATABASE</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="60" height="60" alt="MongoDB" />
         <br /><strong>MongoDB</strong><br /><sub>DATABASE</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="60" height="60" alt="MySQL" />
         <br /><strong>MySQL</strong><br /><sub>DATABASE</sub><br>
       </td>
     </tr>
     <tr>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="60" height="60" alt="Docker" />
         <br /><strong>Docker</strong><br /><sub>DEVOPS</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="60" height="60" alt="Google Cloud" />
         <br /><strong>Google Cloud</strong><br /><sub>CLOUD</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" width="60" height="60" alt="GitHub Actions" />
-        <br /><strong>GitHub Actions</strong><br /><sub>CI / CD</sub><br>
+        <br /><strong>GitHub&nbsp;Actions</strong><br /><sub>CI / CD</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60" height="60" alt="Git" />
         <br /><strong>Git</strong><br /><sub>TOOLS</sub><br>
       </td>
-      <td align="center" width="120">
+      <td align="center" width="145">
         <br><picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" />
           <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
