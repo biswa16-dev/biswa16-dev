@@ -98,12 +98,8 @@
     </tr>
     <tr>
       <td align="center" width="120">
-        <br><picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/ffffff" />
-          <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" />
-          <img src="https://cdn.simpleicons.org/express/ffffff" width="60" height="60" alt="Express.js" />
-        </picture>
-        <br /><strong>Express.js</strong><br /><sub>FRAMEWORK</sub><br>
+        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="60" height="60" alt="C++" />
+        <br /><strong>C++</strong><br /><sub>LANGUAGE</sub><br>
       </td>
       <td align="center" width="120">
         <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-original.svg" width="60" height="60" alt="Firebase" />
@@ -146,12 +142,6 @@
           <img src="https://cdn.simpleicons.org/github/ffffff" width="60" height="60" alt="GitHub" />
         </picture>
         <br /><strong>GitHub</strong><br /><sub>TOOLS</sub><br>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="5" align="center" width="120">
-        <br><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="60" height="60" alt="C++" />
-        <br /><strong>C++</strong><br /><sub>LANGUAGE</sub><br>
       </td>
     </tr>
   </table>
