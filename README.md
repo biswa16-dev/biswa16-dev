@@ -17,7 +17,7 @@
   <img src="./brain.jpg" align="left" width="180" style="margin-right: 20px;" />
   <br/>
   <h4>Hey there! I'm Biswajit Nayak</h4>
-  <p>I am a full-stack developer focused on building intelligent systems that solve real-world problems, not just demos that look good on GitHub. I enjoy working across frontend, backend and AI-driven applications, while continuously learning through real projects, hackathons and open source.</p>
+  <p>I am AI/ML and full-stack developer focused on building intelligent systems that solve real-world problems, not just demos that look good on GitHub. I enjoy working across frontend, backend and AI-driven applications, while continuously learning through real projects, hackathons and open source.</p>
 </div>
 <br clear="both"/>
 
